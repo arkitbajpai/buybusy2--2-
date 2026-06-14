@@ -1,0 +1,25 @@
+.page { min-height: calc(100vh - 64px); padding: 40px 24px; }
+.container { max-width: 900px; margin: 0 auto; }
+.title { font-family: var(--font-display); font-size: 32px; font-weight: 800; margin-bottom: 32px; }
+.count { display: inline-flex; align-items: center; justify-content: center; background: var(--accent); color: #000; border-radius: 50%; width: 32px; height: 32px; font-size: 16px; font-weight: 700; margin-left: 12px; vertical-align: middle; }
+.list { display: flex; flex-direction: column; gap: 20px; }
+.order { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
+.orderHeader { display: flex; align-items: center; justify-content: space-between; padding: 20px 24px; border-bottom: 1px solid var(--border); flex-wrap: wrap; gap: 12px; }
+.orderId { font-family: var(--font-display); font-size: 14px; font-weight: 700; display: block; }
+.orderDate { font-size: 12px; color: var(--text-muted); }
+.orderRight { display: flex; align-items: center; gap: 16px; }
+.status { background: rgba(46,213,115,0.15); color: var(--success); font-size: 12px; font-weight: 600; padding: 4px 12px; border-radius: 50px; border: 1px solid rgba(46,213,115,0.3); }
+.orderTotal { font-family: var(--font-display); font-size: 20px; font-weight: 700; color: var(--accent); }
+.orderItems { display: flex; flex-direction: column; }
+.orderItem { display: flex; align-items: center; gap: 16px; padding: 16px 24px; border-bottom: 1px solid var(--border); }
+.orderItem:last-child { border-bottom: none; }
+.orderItemImg { width: 56px; height: 56px; border-radius: 8px; object-fit: cover; flex-shrink: 0; }
+.orderItemInfo { flex: 1; }
+.orderItemTitle { font-size: 14px; font-weight: 500; display: block; }
+.orderItemMeta { font-size: 12px; color: var(--text-muted); }
+.orderItemTotal { font-weight: 600; font-size: 14px; flex-shrink: 0; }
+.empty { min-height: calc(100vh - 64px); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; color: var(--text-muted); text-align: center; padding: 40px; }
+.empty h2 { font-family: var(--font-display); font-size: 28px; font-weight: 800; color: var(--text-primary); }
+.empty p { font-size: 15px; }
+.shopBtn { margin-top: 8px; padding: 12px 28px; background: var(--accent); color: #000; border-radius: 50px; font-size: 14px; font-weight: 700; transition: var(--transition); }
+.shopBtn:hover { background: var(--accent-dark); }
